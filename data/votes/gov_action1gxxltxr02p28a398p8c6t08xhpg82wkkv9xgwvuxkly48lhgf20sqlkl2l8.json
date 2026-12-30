@@ -1,0 +1,989 @@
+[
+ {
+  "block_time": 1788898351,
+  "epoch_no": 654,
+  "vote": "No",
+  "voter_id": "drep1yg7svuv02gh9j2q574jv06l4xnzwyp63effljze28qe993caj8ras",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1788949770,
+  "epoch_no": 654,
+  "vote": "No",
+  "voter_id": "drep1yfa8r8r36x7x05htftce7qhafrn5nzzr6vazy95pzy6y5dqac0ss7",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1788955128,
+  "epoch_no": 654,
+  "vote": "No",
+  "voter_id": "drep1yfey454nle88k5zd2xzgycdqu4qgreyjr9x59nm2aupd9yqr4szjq",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1788972217,
+  "epoch_no": 654,
+  "vote": "Yes",
+  "voter_id": "drep1ytwlmrm6ksc8sa5fdhm63prqve6hjzvghdc3053zwz6hyeg0ayhg2",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1788976052,
+  "epoch_no": 654,
+  "vote": "No",
+  "voter_id": "drep1y27qjjnz9a7q6zmvpajzqpqylnka6lpkvcm9sgjrdheqt0qq6pchw",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1788978372,
+  "epoch_no": 654,
+  "vote": "Yes",
+  "voter_id": "drep1yt8l5vn8at2kmu5s2qsvw0k73s5v4tuhews827matmsrn8qggczuu",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1788980647,
+  "epoch_no": 654,
+  "vote": "No",
+  "voter_id": "drep1y2y3euudfnw48xeulsfupsttlx8c4xphhaw90d66dvcrazgjdm5uc",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789025553,
+  "epoch_no": 654,
+  "vote": "No",
+  "voter_id": "drep1ygnh2uf4wkc8ldgfxwz7rzuga3m8jtqew9xh5g3n587mg6g3ge0sj",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789046764,
+  "epoch_no": 654,
+  "vote": "No",
+  "voter_id": "drep1y2dnsj0taktxwmzwf4a7sp0mg3rvm3jsetag0h0m83khs3c7d3l6x",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789160968,
+  "epoch_no": 654,
+  "vote": "No",
+  "voter_id": "drep1ytm2zedqf54prqf5kfvzq56dgr7s3p4h53w8z428z6l2c8cj8e33y",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789185651,
+  "epoch_no": 655,
+  "vote": "Yes",
+  "voter_id": "drep1ytrfnk7mslmfrwgqed6l5fyupkx22z59cx4qlwmrvdyjsmgrjejvq",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789195039,
+  "epoch_no": 655,
+  "vote": "Yes",
+  "voter_id": "drep1yfp4qmp849250svle8gw2m5jwjra86e76q8vz97wp998feg9mx9c5",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789200617,
+  "epoch_no": 655,
+  "vote": "Yes",
+  "voter_id": "cc_hot1qgsl88anw66s9yg9hqzux6yujm3wwgcd8mjdt92pp7qn7nqcsc3nq",
+  "voter_role": "ConstitutionalCommittee"
+ },
+ {
+  "block_time": 1789222616,
+  "epoch_no": 655,
+  "vote": "No",
+  "voter_id": "drep1y24xr6m4mkgl7e7886sk3wee7h73mcreysyvhrwzksy5ajqrv0rrv",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789259217,
+  "epoch_no": 655,
+  "vote": "Abstain",
+  "voter_id": "drep1y2hwk9gqua527ghfdysfjuzeuh4zcad7nveqzupm84h5adqjv22cu",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789259405,
+  "epoch_no": 655,
+  "vote": "Yes",
+  "voter_id": "drep1y2hwk9gqua527ghfdysfjuzeuh4zcad7nveqzupm84h5adqjv22cu",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789259462,
+  "epoch_no": 655,
+  "vote": "Yes",
+  "voter_id": "drep1y2hwk9gqua527ghfdysfjuzeuh4zcad7nveqzupm84h5adqjv22cu",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789301492,
+  "epoch_no": 655,
+  "vote": "No",
+  "voter_id": "drep1y269ehxj30k4vfzfc2z84v0xykd3amuy2xn0kv9zf8rhcec2fg2jr",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789339866,
+  "epoch_no": 655,
+  "vote": "No",
+  "voter_id": "drep1yfpj9e6k9q2et7nsutu0e7ymqt0v00aj57chnltjvn0lu0s28xakv",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789353771,
+  "epoch_no": 655,
+  "vote": "No",
+  "voter_id": "drep1ytjyvm958ywjkp57f8wm3havj72lc653tp7ajttxxt6ftgcmcmdk2",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789379528,
+  "epoch_no": 655,
+  "vote": "No",
+  "voter_id": "drep1yggumgdxdpa2dgr85etak35s4v00k07vdhvn5y3xxw33yac77c9hp",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789383087,
+  "epoch_no": 655,
+  "vote": "No",
+  "voter_id": "drep1y2m0g4r66pyaw3p7u454wc0p4f0ygm8ueaev0mgd3tvwm7sskqwqp",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789389103,
+  "epoch_no": 655,
+  "vote": "Yes",
+  "voter_id": "drep1y26sfka2km0p4xw073ujdq406wxxczhdyfh9vw7yxpfselchzkdjn",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789394807,
+  "epoch_no": 655,
+  "vote": "No",
+  "voter_id": "drep1y2200we9c904un36tzaearntzzl63snffuul9qsk0te4utqfkke0w",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789397091,
+  "epoch_no": 655,
+  "vote": "No",
+  "voter_id": "drep1yte3chru8m7d3gzgpwvmgan0gjfxru9r9cyvrkkcerc0wcg6qfvtc",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789397164,
+  "epoch_no": 655,
+  "vote": "No",
+  "voter_id": "drep1ygnmw0mfp7g43capnsxaa55pn2s7z3cvxd6enl8anm33vrcw95wgl",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789440250,
+  "epoch_no": 655,
+  "vote": "No",
+  "voter_id": "drep1ygqgayvx8yzsaj9hprja3l6jy3v4px9z3u8uvecuvm3f92ce7mckx",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789445975,
+  "epoch_no": 655,
+  "vote": "Abstain",
+  "voter_id": "drep1yt6lgdpqjey286qwt287mnk7sdqh95avfmde42vq3mltjys75kg5k",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789475343,
+  "epoch_no": 655,
+  "vote": "No",
+  "voter_id": "drep1yfyx4tzq6hfu5w20n42ry0uc8tskaen57e2eytzwhzy7vkgqhawwu",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789535490,
+  "epoch_no": 655,
+  "vote": "No",
+  "voter_id": "drep1yg5gkkyxwwr7d6qflf2qqp6drkp9432h6cvtmun0dqthusqlkz8hj",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789574702,
+  "epoch_no": 655,
+  "vote": "No",
+  "voter_id": "drep1y22m0k0d5mhv6anulnnh4m6m2cwp8evd3zw2qtjae64aw9chd7gag",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789584344,
+  "epoch_no": 655,
+  "vote": "No",
+  "voter_id": "drep1yf2jzhuc4f7eu2yay9d9ta3dykxxcwn34wz8kak7nhd7vcgrxn7ns",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789621275,
+  "epoch_no": 656,
+  "vote": "No",
+  "voter_id": "drep1y28xhrjxe496rnle8ln3slpggnp8leu3mn244ujrhwet0cc2vmte4",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789627459,
+  "epoch_no": 656,
+  "vote": "No",
+  "voter_id": "drep1ygnw2fxf00pqwd3dmnluhf3vd06lrmmvxpmx8chjup4x3pcafs46n",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789636685,
+  "epoch_no": 656,
+  "vote": "No",
+  "voter_id": "drep1y2t4hsu6zk98407q4ymj5jnm2d52rh76dv6whl88r9dts4qayakaf",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789642343,
+  "epoch_no": 656,
+  "vote": "No",
+  "voter_id": "drep1ytcw6qzpqqclx2yd0zy64ztvlkkhnf6yrzza8whgnq4vz5gh89626",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789647177,
+  "epoch_no": 656,
+  "vote": "No",
+  "voter_id": "drep1yg8aktnf09gdd0jpyhuz3fy22mfjrqrg2ru52907zeeeeqcra6xhe",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789676620,
+  "epoch_no": 656,
+  "vote": "No",
+  "voter_id": "drep1ygj02llvuusnhphvhlxf7d2cxhs53twjnwwl5at3zwht4xc6xdgl4",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789708488,
+  "epoch_no": 656,
+  "vote": "No",
+  "voter_id": "drep1ytuddrgqca0xd4aams6pl9zndpcmxg0rs7z3mggjelm6kscp4arg5",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789723168,
+  "epoch_no": 656,
+  "vote": "Yes",
+  "voter_id": "drep1ygs5hngva3hymv7j4v0aewxpsjqskj9dnmy7j3jz5ven5zqvulq2t",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789802250,
+  "epoch_no": 656,
+  "vote": "No",
+  "voter_id": "drep1yts3qdjsqcnhld4r3uek2uu0n2tnh824tgnf75a83q3yhequuy54u",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789819125,
+  "epoch_no": 656,
+  "vote": "Yes",
+  "voter_id": "drep1y23wk4w6f2aumc92vl9m3x74xzm6jh4ha9wdq09yfq2sl6q8zlv4l",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789832383,
+  "epoch_no": 656,
+  "vote": "Yes",
+  "voter_id": "drep1y2t3t35yx7j8nnh3wkqn2zzhgwqksksn85zv62pjrwzjawczwgyv7",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789838983,
+  "epoch_no": 656,
+  "vote": "No",
+  "voter_id": "drep1ytsj5tchu9qh32zml24ctuvam90tygx8p286uw3n78nlypc2fqmyr",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789848070,
+  "epoch_no": 656,
+  "vote": "No",
+  "voter_id": "drep1yg8vjs7ute7z7vyd8yez5tgjey6043djjfh8d3n7sjev35g064xxc",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789853462,
+  "epoch_no": 656,
+  "vote": "No",
+  "voter_id": "drep1y2j2q9pcl855969ea9csrhdta6slnamctgzuvuqnnkl6fusqyjy36",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789908222,
+  "epoch_no": 656,
+  "vote": "No",
+  "voter_id": "drep1y2q96n4hf0d8jnf6cf7h84z0tr0fn35wh7uv0q4w4hpzckqr8a70c",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789927907,
+  "epoch_no": 656,
+  "vote": "Abstain",
+  "voter_id": "drep1yfeqm8wfd2h9pf2c9y934qskuw3z04selrpr7esf4gdsl2c5zvpgf",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789941414,
+  "epoch_no": 656,
+  "vote": "No",
+  "voter_id": "drep1y2hlgh9600zjlt39dh54z7z8d65kahneck8yhh7ugmzc9as0xrzqd",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1789986052,
+  "epoch_no": 656,
+  "vote": "No",
+  "voter_id": "drep1yfju2f0hy2q0z9x8lahy7v3v4rqm2z8kmv07juercm5zqhqmnunqa",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1790010920,
+  "epoch_no": 656,
+  "vote": "No",
+  "voter_id": "drep1ytq64jdk5fequ0228znae33d3ncs50ujl7qev0uqlx37l8cpjhc2k",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1790011589,
+  "epoch_no": 656,
+  "vote": "Yes",
+  "voter_id": "cc_hot1qdjx6xe6e9zk3fpzk6rakmz84n0cf8ckwjvz4e8e5j2tuscr7ckq4",
+  "voter_role": "ConstitutionalCommittee"
+ },
+ {
+  "block_time": 1790046593,
+  "epoch_no": 657,
+  "vote": "No",
+  "voter_id": "drep1ygj6hupsan57ujlv6l0vw9naxzt5753uhpe79nluymqzlcq7fe4vs",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1790080871,
+  "epoch_no": 657,
+  "vote": "Abstain",
+  "voter_id": "drep1yf5swlr6jwjpx9m8cunjr5v8khfcd642wrvmgq3dedmle8g8lrfgp",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1790082907,
+  "epoch_no": 657,
+  "vote": "No",
+  "voter_id": "drep1y2gh7lj3jt89vs63rtr4vj5g4ulxhmp7t0dkh6hcel90mlsujgqlu",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1790103111,
+  "epoch_no": 657,
+  "vote": "No",
+  "voter_id": "drep1y2gh7lj3jt89vs63rtr4vj5g4ulxhmp7t0dkh6hcel90mlsujgqlu",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1790150168,
+  "epoch_no": 657,
+  "vote": "Abstain",
+  "voter_id": "drep1yfmqpuaq077xuwnxuw29zg9emtttplmz49t0a762l2ksajsfarye5",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1790203705,
+  "epoch_no": 657,
+  "vote": "No",
+  "voter_id": "drep1y2lhe7wn2sr6vme8gnca4jrkhv47uh3tklsykmrqvwzdq4g5s8wju",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1790251890,
+  "epoch_no": 657,
+  "vote": "No",
+  "voter_id": "drep1yf8p623g9s0yxnlnjzealgajyxl57k7n6saeavc7azg0crcahnul9",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1790300288,
+  "epoch_no": 657,
+  "vote": "No",
+  "voter_id": "drep1yffld2866p00cyg3ejjdewtvazgah7jjgk0s9m7m5ytmmdq33v3zh",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1790301599,
+  "epoch_no": 657,
+  "vote": "Abstain",
+  "voter_id": "drep1yt7hfdllz0l707unkh9g2fs9e35dl6d94tvjynnh4t5gw6gcmn4jn",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1790349216,
+  "epoch_no": 657,
+  "vote": "Abstain",
+  "voter_id": "drep1yghae89rq5dvfv78acr0d4fxw5gx47l3fafdzt5kt6mtplggwjq2c",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1790358804,
+  "epoch_no": 657,
+  "vote": "Abstain",
+  "voter_id": "drep1y2wwa9cqns95zzztmz9vw3jm7n8lpd3x8wfvg6wnvvt29ngdm0mlh",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1790440795,
+  "epoch_no": 657,
+  "vote": "No",
+  "voter_id": "drep1yfdfs28uwafjgmrkatdektlzrvha2cmvqjhuz700e04mawq23rmrg",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1790453689,
+  "epoch_no": 657,
+  "vote": "Yes",
+  "voter_id": "cc_hot1qdc65ke6jfq2q25fcn3g89tea30tvrzpptc2tw6g8cdc7pqtmus0y",
+  "voter_role": "ConstitutionalCommittee"
+ },
+ {
+  "block_time": 1790593437,
+  "epoch_no": 658,
+  "vote": "No",
+  "voter_id": "drep1yfx2476p8smc8dyuvgz0lkgwgzdyuuaw9293ncnswy8cfac4xu0z3",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1790610568,
+  "epoch_no": 658,
+  "vote": "Abstain",
+  "voter_id": "drep1yf9jz8f4zm6fe4f79h0xx3sk7tsa2p4tvsgc5vh2dzrwp5qh044fg",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1790642610,
+  "epoch_no": 658,
+  "vote": "Abstain",
+  "voter_id": "drep1y23n4kvdnvx6qsmfgquxtht8ucfmhn0vx495nrs74xhspmqqrqflk",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1790697447,
+  "epoch_no": 658,
+  "vote": "No",
+  "voter_id": "drep1ydpfkyjxzeqvalf6fgvj7lznrk8kcmfnvy9hyl6gr6ez6wgsjaelx",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1790718042,
+  "epoch_no": 658,
+  "vote": "No",
+  "voter_id": "drep1y26dxtv63ax74jqs20h9xw5m7559q4e53tkh2xqwknmw2nstuepzv",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1790738588,
+  "epoch_no": 658,
+  "vote": "No",
+  "voter_id": "drep1yf8jsy2n55rvym9yl9s00qkx3v6m05jk9a2f098gfjfs0acqv9aav",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1790739594,
+  "epoch_no": 658,
+  "vote": "Abstain",
+  "voter_id": "drep1ytvlwvyjmzfyn56n0zz4f6lj94wxhmsl5zky6knnzrf4jygpyahug",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1790740459,
+  "epoch_no": 658,
+  "vote": "Abstain",
+  "voter_id": "drep1ygr9tuapcanc3kpeyy4dc3vmrz9cfe5q7v9wj3x9j0ap3tswtre9j",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1790757021,
+  "epoch_no": 658,
+  "vote": "No",
+  "voter_id": "drep1yg228a8u4jc5qnqmerhs4e29jyyjac3g39z399kt8gr8vfc0ylw7s",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1790800279,
+  "epoch_no": 658,
+  "vote": "No",
+  "voter_id": "drep1ygsrvdukj9unnxue5ffmrkjr9ve7yxz3wvccdstapmw696q8g2w9u",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1790803221,
+  "epoch_no": 658,
+  "vote": "Yes",
+  "voter_id": "drep1y2zu2ls2hqw9dycxl8s8z3d9nmw7s794xh3xn3jytkh30esalzwdv",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1790810759,
+  "epoch_no": 658,
+  "vote": "No",
+  "voter_id": "drep1ygm9wxzrrdqpt0hek5kj7ys6tmsc8dycp7tkjwqxqrhjr6csq3s3t",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1790824332,
+  "epoch_no": 658,
+  "vote": "No",
+  "voter_id": "drep1yteh8udkttzy7frwl6yj5wzyqc04kx65pwwrqefx9j52ymgr6kuak",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1790853201,
+  "epoch_no": 658,
+  "vote": "No",
+  "voter_id": "drep1ytc6867ae0xmkekvmex79r9akyy28eu8nu03jf3xu9fle6c82l4eq",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1790853888,
+  "epoch_no": 658,
+  "vote": "No",
+  "voter_id": "drep1yf6xkrz2w4fdkwjw9u98u3pmzk7c7a0amq95hakcj649dns2r4upl",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1790867370,
+  "epoch_no": 658,
+  "vote": "Yes",
+  "voter_id": "drep1y2t3t35yx7j8nnh3wkqn2zzhgwqksksn85zv62pjrwzjawczwgyv7",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1790931437,
+  "epoch_no": 659,
+  "vote": "No",
+  "voter_id": "drep1ytpkv5fdc3cutccr5mp2leqrv2q5gt0uhka3gnrggcgrynsr4hxfp",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1790987927,
+  "epoch_no": 659,
+  "vote": "No",
+  "voter_id": "drep1ytfwpmt2fvdnyvlswyjyggpf8alwkpm7ha6cua9nsak525ssmvm57",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1790991251,
+  "epoch_no": 659,
+  "vote": "No",
+  "voter_id": "drep1yf7rhr6k8gfecdn8z5r38uqyaafcfr785lsgzsvc7ye3m9g3z20kj",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791036527,
+  "epoch_no": 659,
+  "vote": "No",
+  "voter_id": "drep1yt05vsgtruppuej5jzmswd7tj86ujanydq27qxc2nksrt8szgtg0g",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791063735,
+  "epoch_no": 659,
+  "vote": "No",
+  "voter_id": "drep1y2cnrwkyg6wtsw9jm3tx7hj39nmnhwnmffup6v2sunjqvus4tlua9",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791073571,
+  "epoch_no": 659,
+  "vote": "No",
+  "voter_id": "drep1ytckh5852vysgdg0j5y63ga7k0q4udwfjuprgx4pjwwt8dsjehfza",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791133340,
+  "epoch_no": 659,
+  "vote": "No",
+  "voter_id": "drep1yfzzwr8jznn02mzepvs6y9n4329eskzpgygjdh4ew28szpcd5hr4f",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791139911,
+  "epoch_no": 659,
+  "vote": "No",
+  "voter_id": "drep1y23tfs3c25kfmyqzy5d3364g4smp59esdmzxynqd5ndjjgq5dx7c7",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791143541,
+  "epoch_no": 659,
+  "vote": "Abstain",
+  "voter_id": "drep1yfpx6k5h4ms4gvmnz4s065p8z78kj0fzv8py6lzjzglevjck6wyf8",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791161101,
+  "epoch_no": 659,
+  "vote": "Yes",
+  "voter_id": "drep1ytfnmf4uftt4fe0h63xhadl0v402gr6nnhtcgrq2sas26kgaf3n5y",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791176497,
+  "epoch_no": 659,
+  "vote": "No",
+  "voter_id": "drep1y2utmer3m25qvcfrmglld88yueq9se3d8hqjnj20wk4q0cgz92za6",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791189351,
+  "epoch_no": 659,
+  "vote": "No",
+  "voter_id": "drep1ytkz2ha7m9nvsr9qnyfyw2c37fkfkm897q0scm3tz2npl3smpwxsy",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791200949,
+  "epoch_no": 659,
+  "vote": "No",
+  "voter_id": "drep1y2m0putteu5wcdf3dtww7p9tvfupqut5tplscdkd9q65uqcrx4p8e",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791208275,
+  "epoch_no": 659,
+  "vote": "No",
+  "voter_id": "drep1ytkzpmmukjy6qn6xd5skqm0ypcj5juw9rxddr5mmlzgjvtcghwqjr",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791214384,
+  "epoch_no": 659,
+  "vote": "No",
+  "voter_id": "drep1yt4lyf0fwlrz8k6j5evd3rxw0sqp67qkh36su98a97q3qsc0h03y4",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791219244,
+  "epoch_no": 659,
+  "vote": "Abstain",
+  "voter_id": "drep1y2f5m5mn48q65xkw65q2kfd2tkakz3lh8553ugmcsq0ahnsl2nfcj",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791225197,
+  "epoch_no": 659,
+  "vote": "No",
+  "voter_id": "drep1y290s8rwsezxkct6urmqne8tc92wqtltal8dfxfk45xj6eqn2mgfx",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791229752,
+  "epoch_no": 659,
+  "vote": "Yes",
+  "voter_id": "drep1yf7nwlcvdql5kqvaqvmzyj5azqcc5s4y4wm2sm0ng3nzkkgpavmcg",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791232105,
+  "epoch_no": 659,
+  "vote": "Yes",
+  "voter_id": "drep1ygs99wsy49h9vydggncfeck2xwmngyeltp66pvgzl6jz63s6qmu3p",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791237921,
+  "epoch_no": 659,
+  "vote": "No",
+  "voter_id": "drep1yfhnj6jxmets33rnggtz3m9mur3e350d8dsnlnrt43z0uvsgwj7xz",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791259264,
+  "epoch_no": 659,
+  "vote": "No",
+  "voter_id": "drep1y2v2ncht76apatlnxgtz8h8zy943avf7padqkkvycmzmcpcre7fek",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791264520,
+  "epoch_no": 659,
+  "vote": "No",
+  "voter_id": "drep1ytrf7kdyhk6ft3fqzqqqaszam6gt2fljpsvwkvngamyrvks6faung",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791323940,
+  "epoch_no": 660,
+  "vote": "No",
+  "voter_id": "drep1yfqt3wt0v2uvhawx9anzfqty4x7gwwu04wzr9ucga4yd7mct7dup8",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791360109,
+  "epoch_no": 660,
+  "vote": "No",
+  "voter_id": "drep1ytuufvd6maykgfcp20fxgpx7g6a9z2suchqehfejwdsx8cgpx80yg",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791408416,
+  "epoch_no": 660,
+  "vote": "No",
+  "voter_id": "drep1yglrf4el8gghum239fggvfrau25k2576y4dvcz65r2ukj8sqpsc2k",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791414968,
+  "epoch_no": 660,
+  "vote": "Abstain",
+  "voter_id": "drep1ygrnrg598f38xxg83cg6hudq209w0t578lq9ceh9np99d8cgn67wp",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791418978,
+  "epoch_no": 660,
+  "vote": "No",
+  "voter_id": "drep1yt8trnz8e5cnylmyygt0pyzrfw92rt9s42kg8t4rhm6t0dstyvmdn",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791421968,
+  "epoch_no": 660,
+  "vote": "Yes",
+  "voter_id": "drep1yg5myctyh4amewxt4585npfynpk98erc9e76d9tyhc2hhfcrvfggd",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791422145,
+  "epoch_no": 660,
+  "vote": "No",
+  "voter_id": "drep1ygehgu65kchqm929zp69xhl06hqkpcjv0rzy44sx40qhufqgh3xv2",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791424904,
+  "epoch_no": 660,
+  "vote": "No",
+  "voter_id": "drep1y27a56gx9vm6yhjm9wsvvp847mt0dv4cyx93vz2r5rjytnsew90d6",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791425029,
+  "epoch_no": 660,
+  "vote": "No",
+  "voter_id": "drep1y27a56gx9vm6yhjm9wsvvp847mt0dv4cyx93vz2r5rjytnsew90d6",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791441261,
+  "epoch_no": 660,
+  "vote": "Yes",
+  "voter_id": "drep1yguj8zu48n99pv70yl6ckzt9hdgjy8yjnlqs2uyzcpafnjgu4vkul",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791445877,
+  "epoch_no": 660,
+  "vote": "No",
+  "voter_id": "drep1yfsgx4dqfcxxs0ms533twzs7w0cvw8vq8qwzmjyrp280jfsl8gusv",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791456333,
+  "epoch_no": 660,
+  "vote": "No",
+  "voter_id": "drep1yt8p080ajks6zdnxd9z6a6q60p9sm9j5rl7tc63mfna8r6cnp4wr3",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791470313,
+  "epoch_no": 660,
+  "vote": "No",
+  "voter_id": "drep1ytgsdkfznvjnwdxrzvf8x6tn4ctfukqqphsammzkfwatgsqgnpf2w",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791492916,
+  "epoch_no": 660,
+  "vote": "No",
+  "voter_id": "drep1y2xacakh0g8q4exfgmvywy62an74cj7ejcpcrgq6vh4dckqhtsyh5",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791495504,
+  "epoch_no": 660,
+  "vote": "No",
+  "voter_id": "drep1y26nj0u86z00s2c6yteecduedrzxxrxrn39th5mau0h0r5gszp025",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791498196,
+  "epoch_no": 660,
+  "vote": "No",
+  "voter_id": "drep1yfaq8dsam7nusdccey2x2p684f6ulhr42pv24tslv0terqs3nq50q",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791510376,
+  "epoch_no": 660,
+  "vote": "Yes",
+  "voter_id": "drep1ytfnmf4uftt4fe0h63xhadl0v402gr6nnhtcgrq2sas26kgaf3n5y",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791527913,
+  "epoch_no": 660,
+  "vote": "No",
+  "voter_id": "drep1y2hky8fgx58luuuz5at5dr4xw0jzlre87wwyw3agra9f8js5eu9hp",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791581842,
+  "epoch_no": 660,
+  "vote": "Abstain",
+  "voter_id": "drep1yt77crnmjuqkj9gcwjjsurez7s07jhwhyt4suxs3xeqftcsfrspun",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791593262,
+  "epoch_no": 660,
+  "vote": "No",
+  "voter_id": "drep1yt9dq806jcm56wzhnv2yrf6gcyq7h4gap8gxewfykk0dtfs7vf843",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791643093,
+  "epoch_no": 660,
+  "vote": "Abstain",
+  "voter_id": "drep1yf7kjx5rlyuyzxkr4dzyccdfs8tesh29amrtcpyplu3asnqjgmdz3",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791658541,
+  "epoch_no": 660,
+  "vote": "No",
+  "voter_id": "drep1ygsgfhcydhlfglamhzkjn97rz3edef8a4z99fwl2frcwnrcmgurt3",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791660823,
+  "epoch_no": 660,
+  "vote": "No",
+  "voter_id": "drep1yt5cc878w5c8umxrfudnmzw425epxnvvttw7hhrhwfhp0zqf400ze",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791664412,
+  "epoch_no": 660,
+  "vote": "No",
+  "voter_id": "drep1ytamqncvuz2r0atkwxwgcn5zmgxm09j0g2lgcrp7ddqfsfcsgnr8s",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791675266,
+  "epoch_no": 660,
+  "vote": "Abstain",
+  "voter_id": "drep1ytwn2u7qpy4ur7k3xqd7eehft3g2yjpxf46rugwzmndkyesd0m5nt",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791682662,
+  "epoch_no": 660,
+  "vote": "No",
+  "voter_id": "drep1ygpzpm4q38rfueu2use5te4ylykn4smvs7cxj2ggvktcjkqpxhvf4",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791698320,
+  "epoch_no": 660,
+  "vote": "No",
+  "voter_id": "drep1yg5v33dh3pvf9xelauyd5l9qsa3yd6lezf4u7kccp3xqwjspcz3py",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791706913,
+  "epoch_no": 660,
+  "vote": "Yes",
+  "voter_id": "drep1yt9rp59j57rxev92qzsjyxpnyul8gc94fny4af32hr35l0qh9ahj8",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791709734,
+  "epoch_no": 660,
+  "vote": "No",
+  "voter_id": "drep1yg5pzxhp0lu0m7757ww2hke8qhcuqgqt3c2ezphngwytz4gjr6yge",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791710806,
+  "epoch_no": 660,
+  "vote": "No",
+  "voter_id": "drep1y293f6495fvld5zqv0uqsjpjt25zzdkjglys7ykc678jtkghet05n",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791712231,
+  "epoch_no": 660,
+  "vote": "Yes",
+  "voter_id": "cc_hot1q2ccqmm64956nc65aw65gcn9354c3ldlfqp03qh2v2y5ueqhzw8g4",
+  "voter_role": "ConstitutionalCommittee"
+ },
+ {
+  "block_time": 1791717780,
+  "epoch_no": 660,
+  "vote": "No",
+  "voter_id": "drep1y2ltat8kjqrmnff3lkkpxy0j5tn66d3m0gy64dc92asft5g6dl9ws",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791718445,
+  "epoch_no": 660,
+  "vote": "Yes",
+  "voter_id": "cc_hot1qvh20fuwhy2dnz9e6d5wmzysduaunlz5y9n8m6n2xen3pmqqvyw8v",
+  "voter_role": "ConstitutionalCommittee"
+ },
+ {
+  "block_time": 1791729597,
+  "epoch_no": 660,
+  "vote": "Abstain",
+  "voter_id": "drep1ygnypzfv2v8fmfelthahvn0rqyh54sf6z2aa5m7f3fkjgqqt8l2qq",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791738188,
+  "epoch_no": 660,
+  "vote": "No",
+  "voter_id": "drep1y2zu74gt8sxtrxcngqsmrnupkzrtmlqshmvmm5qtuhxx6xqt7yhaw",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791741692,
+  "epoch_no": 660,
+  "vote": "No",
+  "voter_id": "drep1ygtvnwgsucstvesms2hv9vc8hw3tye5zhzldmszrxqd2rxsje5c6m",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791744000,
+  "epoch_no": 660,
+  "vote": "Abstain",
+  "voter_id": "drep1yfe9en4hsgc3r6nhtmwjeljh06hgnvt9yzzkwqcftvdj34cdxdg7u",
+  "voter_role": "DRep"
+ },
+ {
+  "block_time": 1791750487,
+  "epoch_no": 660,
+  "vote": "No",
+  "voter_id": "drep1y2dptycrks2ggae95leeh66m0l0svet98c44hl4rmaec7as6hgpp3",
+  "voter_role": "DRep"
+ }
+]
