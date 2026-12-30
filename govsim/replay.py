@@ -2,33 +2,66 @@
 
 from fractions import Fraction
 
-from . import fetch, rule
+from . import activity, fetch, rule
 
 THRESHOLDS = [Fraction(percent, 100) for percent in range(51, 81)]
 LOVELACE_PER_ADA = 1_000_000
+NO_CONFIDENCE = "drep_always_no_confidence"
+
+
+def latest_drep_votes(votes):
+    """Return each DRep's last vote on one action."""
+    latest = {}
+    for vote in sorted(votes, key=lambda v: v["block_time"]):
+        if vote["voter_role"] == "DRep":
+            latest[vote["voter_id"]] = vote["vote"]
+    return latest
+
+
+def rebuilt_powers(votes, power, active):
+    """Rebuild one action's DRep yes power and no power from single votes.
+
+    Yes power is the power of every DRep whose last vote is yes. No power is
+    the no-confidence option plus every active DRep whose last vote is no or
+    that did not vote. DReps that abstained and inactive DReps are left out.
+    """
+    latest = latest_drep_votes(votes)
+    yes = sum(power.get(drep, 0) for drep, vote in latest.items() if vote == "Yes")
+    no = power.get(NO_CONFIDENCE, 0) + sum(
+        amount for drep, amount in power.items()
+        if drep.startswith("drep1") and drep in active
+        and latest.get(drep) not in ("Yes", "Abstain")
+    )
+    return yes, no
 
 
 def records(loaded):
     """Turn stored actions into the values the rule needs."""
+    last_epoch = max(item["summary"]["epoch_no"] for item in loaded)
+    active = activity.active_dreps(
+        fetch.drep_updates(), fetch.drep_votes(), fetch.all_actions(), last_epoch)
     result = []
     for item in loaded:
         action, summary = item["action"], item["summary"]
-        closed_epoch = action["ratified_epoch"] or action["expired_epoch"]
+        counted_epoch = summary["epoch_no"]
+        yes, no = rebuilt_powers(
+            item["votes"], fetch.drep_power(counted_epoch), active[counted_epoch])
         result.append({
             "id": action["proposal_id"],
             "tx": action["proposal_tx_hash"],
             "status": item["status"],
             "proposed_epoch": action["proposed_epoch"],
-            "closed_epoch": closed_epoch,
+            "closed_epoch": action["ratified_epoch"] or action["expired_epoch"],
             "last_voting_epoch": action["expiration"],
-            "counted_epoch": summary["epoch_no"],
+            "counted_epoch": counted_epoch,
             "ada": sum(int(w["amount"]) for w in action["withdrawal"]) // LOVELACE_PER_ADA,
-            "drep_yes_power": int(summary["drep_yes_vote_power"]),
-            "drep_share": rule.drep_yes_share(
-                int(summary["drep_yes_vote_power"]), int(summary["drep_no_vote_power"])),
+            "drep_yes_power": yes,
+            "drep_no_power": no,
+            "drep_share": rule.drep_yes_share(yes, no),
+            "koios_yes_power": int(summary["drep_yes_vote_power"]),
+            "koios_no_power": int(summary["drep_no_vote_power"]),
             "committee_share": rule.committee_yes_share(
                 summary["committee_yes_votes_cast"], summary["committee_abstain_votes_cast"]),
-            "votes": item["votes"],
         })
     return result
 
@@ -41,35 +74,28 @@ def check(recs):
     ]
 
 
-def yes_power_from_votes(rec, epoch):
-    """Add up the voting power of every DRep that voted yes, at one epoch."""
-    power = fetch.drep_power(epoch)
-    latest = {}
-    for vote in sorted(rec["votes"], key=lambda v: v["block_time"]):
-        if vote["voter_role"] == "DRep":
-            latest[vote["voter_id"]] = vote["vote"]
-    return sum(power.get(drep, 0) for drep, vote in latest.items() if vote == "Yes")
+def _agrees(rebuilt, stored, tolerance):
+    if stored == 0:
+        return rebuilt == 0
+    return abs(Fraction(rebuilt - stored, stored)) <= tolerance
 
 
 def cross_check(recs, tolerance=Fraction(1, 1000)):
-    """Compare yes power rebuilt from single votes with the stored total.
-
-    Returns, for each epoch offset tried, how many actions agree within the
-    tolerance. Offset 0 is the epoch the totals were counted in; -1 is the
-    epoch before it.
-    """
-    agree = {}
-    for offset in (-1, 0):
-        count = 0
-        for r in recs:
-            rebuilt = yes_power_from_votes(r, r["counted_epoch"] + offset)
-            stored = r["drep_yes_power"]
-            if stored == 0:
-                count += rebuilt == 0
-            elif abs(Fraction(rebuilt - stored, stored)) <= tolerance:
-                count += 1
-        agree[offset] = count
-    return agree
+    """Compare the rebuilt powers and shares with Koios's own totals."""
+    gaps = [
+        abs(r["drep_share"] - rule.drep_yes_share(r["koios_yes_power"], r["koios_no_power"]))
+        for r in recs
+    ]
+    no_gaps = [
+        abs(Fraction(r["drep_no_power"] - r["koios_no_power"], r["koios_no_power"]))
+        for r in recs if r["koios_no_power"]
+    ]
+    return {
+        "yes": sum(_agrees(r["drep_yes_power"], r["koios_yes_power"], tolerance) for r in recs),
+        "no": sum(_agrees(r["drep_no_power"], r["koios_no_power"], tolerance) for r in recs),
+        "largest_no_gap": max(no_gaps),
+        "largest_share_gap": max(gaps),
+    }
 
 
 def replay(recs, thresholds=THRESHOLDS):

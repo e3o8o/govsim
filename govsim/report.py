@@ -82,9 +82,6 @@ def report_md(recs, mismatches, agreement, rows):
     fetched = json.loads((fetch.DATA / "fetched.json").read_text())
     day = time.strftime("%d %B %Y", time.gmtime(fetched["fetched_at_unix"])).lstrip("0")
     at75 = by_percent[75]
-    best_offset = max(agreement, key=agreement.get)
-    epoch_words = "the epoch the totals were counted in" if best_offset == 0 else "the epoch before the totals were counted"
-
     lines = [
         "# Treasury withdrawals under other DRep thresholds",
         "",
@@ -122,14 +119,18 @@ def report_md(recs, mismatches, agreement, rows):
         "The rule: DRep yes power divided by yes power plus no power is at least 67%, "
         "and at least two thirds of the seven committee members that did not abstain voted yes.",
         "",
-        f"A second check rebuilt each action's yes power from single DRep votes and each DRep's voting power in {epoch_words}. "
-        f"It agrees with the stored total within 0.1% for {agreement[best_offset]} of {len(recs)} withdrawals.",
+        "The DRep share is rebuilt from single votes: each DRep's last vote, its voting power in the epoch the votes were counted, "
+        "and whether it was active in that epoch. Koios's own totals are used only to check the result.",
+        "",
+        f"- Yes power agrees with Koios within 0.1% for {agreement['yes']} of {len(recs)} withdrawals.",
+        f"- No power agrees within 0.1% for {agreement['no']} of {len(recs)}. The largest gap is {float(agreement['largest_no_gap']) * 100:.2f}%.",
+        f"- The largest gap in the DRep yes share is {float(agreement['largest_share_gap']) * 100:.2f} percentage points.",
         "",
         "## Limits",
         "",
         "- Votes are held fixed. Under another threshold, voters and proposers would act differently.",
         "- A ratified action closes when it passes. Its share is the share at that moment, which is why the table counts the actions with voting time left.",
-        "- The no power (DReps that voted no, active DReps that did not vote, and the no-confidence option) is taken from Koios totals. The prototype rebuilds only the yes power.",
+        "- Which DReps were active is rebuilt from certificates and votes. Two details of that rule were set by fit to Koios's totals, and the ledger code was not read. The no power still differs from Koios by up to the gap above.",
         "- The committee is counted as seven members for the whole period.",
         f"- The {len(recs)} withdrawals were submitted in {len({r['tx'] for r in recs})} transactions. Withdrawals submitted together are not independent decisions.",
         "",

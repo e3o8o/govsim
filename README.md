@@ -29,6 +29,7 @@ python3 -m unittest discover tests
 | Path | What it holds |
 | --- | --- |
 | `govsim/rule.py` | The ratification rule for a treasury withdrawal |
+| `govsim/activity.py` | Which DReps were active in each epoch |
 | `govsim/fetch.py` | The download from Koios and the stored copy |
 | `govsim/replay.py` | The check against real outcomes and the replay |
 | `govsim/report.py` | The report and the chart |
@@ -45,6 +46,8 @@ It excludes the other six action types, other parameters, and voters who change 
 ## Result
 
 At a 75% DRep threshold, 43 of the 70 ratified treasury withdrawals had not reached the threshold when they closed. 28 of the 43 still had voting epochs left. The coded rule gives the real outcome for 109 of 109 closed withdrawals.
+
+The DRep yes share is rebuilt from single votes, each DRep's voting power, and whether the DRep was active. It differs from Koios's own totals by at most 0.09 percentage points.
 
 The full table, the chart and the limits are in [report/report.md](report/report.md).
 

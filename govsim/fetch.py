@@ -46,8 +46,51 @@ def fetch_votes(action_id):
     })
 
 
+def fetch_drep_history(refresh=False, log=print):
+    """Download what DRep activity depends on: every DRep certificate and vote."""
+    updates_path = DATA / "drep_updates.json"
+    if refresh or not updates_path.exists():
+        log("Fetching DRep registrations, updates and retirements")
+        rows = koios.get("drep_updates", {
+            "select": "drep_id,action,block_time,update_tx_hash,cert_index",
+            "order": "block_time.asc,update_tx_hash.asc,cert_index.asc",
+        })
+        _write_rows(updates_path, [[r["drep_id"], r["action"], r["block_time"]] for r in rows])
+    votes_path = DATA / "drep_votes.json"
+    if refresh or not votes_path.exists():
+        log("Fetching every DRep vote")
+        rows = koios.get("vote_list", {
+            "voter_role": "eq.DRep",
+            "select": "voter_id,proposal_id,vote,block_time,vote_tx_hash",
+            "order": "block_time.asc,vote_tx_hash.asc,voter_id.asc,proposal_id.asc",
+        })
+        _write_rows(votes_path, [[r["voter_id"], r["proposal_id"], r["vote"], r["block_time"]] for r in rows])
+
+
+def _write_rows(path, rows):
+    """Store rows one per line, so the file stays small and diffs stay readable."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text("[\n" + ",\n".join(json.dumps(row) for row in rows) + "\n]\n")
+
+
+def drep_updates():
+    """Return [drep_id, action, block_time] for every DRep certificate, oldest first."""
+    return _read(DATA / "drep_updates.json")
+
+
+def drep_votes():
+    """Return [drep_id, action_id, vote, block_time] for every DRep vote, oldest first."""
+    return _read(DATA / "drep_votes.json")
+
+
+def all_actions():
+    """Return every governance action of every type."""
+    return _read(DATA / "actions.json")
+
+
 def fetch(refresh=False, log=print):
     """Download the data the replay needs. Skip files that already exist."""
+    fetch_drep_history(refresh, log)
     actions_path = DATA / "actions.json"
     if refresh or not actions_path.exists():
         log("Fetching the list of governance actions")

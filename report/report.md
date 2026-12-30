@@ -19,7 +19,7 @@ At a 75% DRep threshold, 43 of the 70 ratified treasury withdrawals had not reac
 
 ![Outcomes that differ at each threshold](chart.svg)
 
-The lowest DRep yes share among ratified withdrawals was 67.39%. Expired withdrawals with DRep support at or over 67%, stopped by the Constitutional Committee: 1.
+The lowest DRep yes share among ratified withdrawals was 67.37%. Expired withdrawals with DRep support at or over 67%, stopped by the Constitutional Committee: 1.
 
 ## How the rule was checked
 
@@ -27,13 +27,17 @@ The coded rule gives the real outcome for 109 of 109 withdrawals.
 
 The rule: DRep yes power divided by yes power plus no power is at least 67%, and at least two thirds of the seven committee members that did not abstain voted yes.
 
-A second check rebuilt each action's yes power from single DRep votes and each DRep's voting power in the epoch the totals were counted in. It agrees with the stored total within 0.1% for 109 of 109 withdrawals.
+The DRep share is rebuilt from single votes: each DRep's last vote, its voting power in the epoch the votes were counted, and whether it was active in that epoch. Koios's own totals are used only to check the result.
+
+- Yes power agrees with Koios within 0.1% for 109 of 109 withdrawals.
+- No power agrees within 0.1% for 96 of 109. The largest gap is 0.47%.
+- The largest gap in the DRep yes share is 0.09 percentage points.
 
 ## Limits
 
 - Votes are held fixed. Under another threshold, voters and proposers would act differently.
 - A ratified action closes when it passes. Its share is the share at that moment, which is why the table counts the actions with voting time left.
-- The no power (DReps that voted no, active DReps that did not vote, and the no-confidence option) is taken from Koios totals. The prototype rebuilds only the yes power.
+- Which DReps were active is rebuilt from certificates and votes. Two details of that rule were set by fit to Koios's totals, and the ledger code was not read. The no power still differs from Koios by up to the gap above.
 - The committee is counted as seven members for the whole period.
 - The 109 withdrawals were submitted in 55 transactions. Withdrawals submitted together are not independent decisions.
 
